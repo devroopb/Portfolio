@@ -25,7 +25,7 @@ HERO_VISUAL_PATH = ASSETS_PATH / "hero_data_visual.png"
 GITHUB = "https://github.com/devroopb"
 LINKEDIN = "https://www.linkedin.com/in/devroopb/"
 EMAIL = "indroneil20@gmail.com"
-OTHER_PROJECTS_PAGE = "pages/Other projects.py"
+OTHER_PROJECTS_PAGE = "pages/other_projects.py"
 
 
 def image_as_data_uri(path):
@@ -783,7 +783,7 @@ def render_navigation():
     with nav_links:
         st.html("""
         <div class="nav-links">
-            <a href="#projects">PROJECTS</a>
+            <a href="#projects">FEATURED PROJECTS</a>
             <a href="#case-studies">CASE STUDIES</a>
             <a href="#about">ABOUT</a>
             <a href="#contact">CONTACT</a>
