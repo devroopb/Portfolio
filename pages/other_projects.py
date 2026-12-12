@@ -142,6 +142,63 @@ PROJECTS = [
             "Google-Data-Analytics-Capstone-Project---Cyclistic-Bike-Sharing"
         ),
     },
+    {
+        "title": "FiveThirtyEight Comic Book Analysis",
+        "description": (
+            "Exploration of Marvel and DC comic book character data, "
+            "examining character attributes, appearances, and "
+            "first appearance years."
+        ),
+        "image": "comic.png",
+        "tags": [
+            "Python",
+            "Pandas",
+            "Jupyter Notebook",
+            "Data Analysis",
+        ],
+        "github": (
+            "https://github.com/devroopb/"
+            "FiveThirtyEight-Comicbook-Dataset"
+        ),
+    },
+    {
+        "title": "Movies Feature Correlation",
+        "description": (
+            "Exploratory analysis of movie industry data, examining "
+            "correlations between financial and other film features, "
+            "with a focus on budget relationships."
+        ),
+        "image": "movies.png",
+        "tags": [
+            "Python",
+            "Pandas",
+            "Correlation Analysis",
+            "Data Visualisation",
+        ],
+        "github": (
+            "https://github.com/devroopb/"
+            "Movies-Feature-Correlation"
+        ),
+    },
+    {
+        "title": "Nashville Housing Data Cleaning",
+        "description": (
+            "A SQL-based data cleaning project using Nashville housing "
+            "data, applying transformation and standardisation techniques "
+            "to prepare the dataset for analysis."
+        ),
+        "image": "nashville_housing.png",
+        "tags": [
+            "SQL Server",
+            "T-SQL",
+            "Data Cleaning",
+            "Data Preparation",
+        ],
+        "github": (
+            "https://github.com/devroopb/"
+            "Nashville-Housing-Data-Cleaning"
+        ),
+    },
 ]
 
 
@@ -439,7 +496,7 @@ page_html = f"""
 <div class="other-projects-page">
 
     <div class="other-eyebrow">
-        Additional Work / 01—04
+        Additional Work / 01—07
     </div>
 
     <h1 class="other-heading">Other Projects</h1>
