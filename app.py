@@ -1035,9 +1035,11 @@ def render_homepage():
         <div class="about-facts">
             <div>
                 <span>EDUCATION</span>
-                <strong>BSc Computer Science</strong>
-                <small>University of Victoria · Mathematics minor</small>
-                <small>Google Data Analytics Professional Certificate · Coursera</small>
+                <strong>BSc Computer Science · Mathematics minor</strong>
+                <small>University of Victoria</small>
+                <strong></strong>
+                <strong>Google Data Analytics Professional Certificate</strong>
+                <small>Coursera</small>
             </div>
 
             <div>
